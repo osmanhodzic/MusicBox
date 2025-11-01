@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Music Box App</string>
+    <string name="song_name">Diamonds</string>
+    <string name="artist_name">Sam Smith</string>
+</resources>
